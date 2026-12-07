@@ -1,0 +1,1599 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/hwbqtkby",
+    "index": 1,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "backgroundColor": "rgba(255,255,255,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/p83mt83u",
+      "name": "Title and Content",
+      "type": "obj",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/vmhw7i1c",
+          "editable": false,
+          "name": "Title 1",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "Click to edit Master title style",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/ul8vyd0r",
+          "editable": false,
+          "name": "Content Placeholder 2",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master text styles",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master text styles"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second level"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third level"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth level"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth level"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/9kfe5sj6",
+          "editable": false,
+          "name": "Date Placeholder 3",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "11/28/2026",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "11/28/2026",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "11/28/2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/8j6dwnil",
+          "editable": false,
+          "name": "Footer Placeholder 4",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "@SIH Idea submission- Template",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "@SIH Idea submission- Template",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "@SIH Idea submission- Template"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/7ixw3i1g",
+          "editable": false,
+          "name": "Slide Number Placeholder 5",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "2",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "2",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "type": "master",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/ri5g3q5g",
+          "editable": false,
+          "name": "Title Placeholder 1",
+          "position": {
+            "left": 64,
+            "top": -5,
+            "width": 1152,
+            "height": 120
+          },
+          "geometry": "rect",
+          "lineWidth": 1,
+          "text": "Click to edit Master title style",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/6hwfu54v",
+          "editable": false,
+          "name": "Text Placeholder 2",
+          "position": {
+            "left": 64,
+            "top": 115,
+            "width": 1152,
+            "height": 528.17
+          },
+          "geometry": "rect",
+          "lineWidth": 1,
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "style": {
+            "anchor": 1,
+            "vertical": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master text styles",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master text styles",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/qxsr69kr",
+          "editable": false,
+          "name": "Date Placeholder 3",
+          "position": {
+            "left": 64,
+            "top": 667.33,
+            "width": 298.67,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "11/28/2026",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "11/28/2026",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "11/28/2026",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/ry1szulc",
+          "editable": false,
+          "name": "Footer Placeholder 4",
+          "position": {
+            "left": 437.33,
+            "top": 667.33,
+            "width": 405.33,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "@SIH Idea submission- Template",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "@SIH Idea submission- Template",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "@SIH Idea submission- Template",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/czu98z2x",
+          "editable": false,
+          "name": "Slide Number Placeholder 5",
+          "position": {
+            "left": 917.33,
+            "top": 667.33,
+            "width": 298.67,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "2",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "2",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "2",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/6d8jed0r",
+      "editable": true,
+      "name": "Picture 3",
+      "position": {
+        "left": -46.46,
+        "top": -33.03,
+        "width": 1350.98,
+        "height": 759.93
+      },
+      "contentType": "image/png",
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 15960
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 15960
+      }
+    },
+    {
+      "order": 2,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/dkvmpszm",
+      "editable": true,
+      "name": "Title 1",
+      "position": {
+        "left": 19.21,
+        "top": 27.2,
+        "width": 1152,
+        "height": 67.2
+      },
+      "text": "PROPOSED SOLUTION",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 48,
+        "typeface": "Times New Roman",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PROPOSED SOLUTION",
+          "runs": [
+            {
+              "index": 1,
+              "text": "PROPOSED SOLUTION",
+              "fontSize": 48,
+              "typeface": "Times New Roman",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/lczil8jm",
+      "editable": true,
+      "name": "Picture 2",
+      "position": {
+        "left": -46.46,
+        "top": -42.62,
+        "width": 612.86,
+        "height": 144.81
+      },
+      "contentType": "image/png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "right": 0.62527,
+        "bottom": 0
+      },
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      }
+    },
+    {
+      "order": 4,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/7eh0ny1c",
+      "editable": true,
+      "name": "Picture 4",
+      "position": {
+        "left": 1077.39,
+        "top": -42.62,
+        "width": 227.13,
+        "height": 144.81
+      },
+      "contentType": "image/png",
+      "crop": {
+        "left": 0.86112,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      }
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/9072xkry",
+      "editable": true,
+      "name": "Rectangle 1",
+      "position": {
+        "left": -62.84,
+        "top": 673.85,
+        "width": 1380.65,
+        "height": 53.04
+      },
+      "geometry": "rect",
+      "fillColor": "#0070C0",
+      "lineWidth": 1,
+      "style": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      }
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/x4r21kru",
+      "editable": true,
+      "name": "Slide Number Placeholder 5",
+      "position": {
+        "left": 978.25,
+        "top": 680.84,
+        "width": 298.67,
+        "height": 38.33
+      },
+      "text": "2",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 21.33,
+        "typeface": "TradeGothic",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2",
+          "runs": [
+            {
+              "index": 1,
+              "text": "2",
+              "fontSize": 21.33,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/w3i1sfa9",
+      "editable": true,
+      "name": "Footer Placeholder 6",
+      "position": {
+        "left": 0,
+        "top": 681.67,
+        "width": 589.68,
+        "height": 38.33
+      },
+      "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 21.33,
+        "typeface": "TradeGothic",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+          "style": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+              "fontSize": 21.33,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/qx4nud0b",
+      "editable": true,
+      "name": "solution-lead",
+      "position": {
+        "left": 72,
+        "top": 140,
+        "width": 1136,
+        "height": 52
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "RoadGuard links each citizen photo to a road contract, a repair notice and a visual close-out check.",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "RoadGuard links each citizen photo to a road contract, a repair notice and a visual close-out check.",
+          "style": {
+            "fontSize": 25.33,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "RoadGuard links each citizen photo to a road contract, a repair notice and a visual close-out check.",
+              "fontSize": 25.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/ryd4nihw",
+      "editable": true,
+      "name": "card-Citizen evidence",
+      "position": {
+        "left": 58,
+        "top": 220,
+        "width": 356,
+        "height": 235
+      },
+      "geometry": "roundRect",
+      "fillColor": "#202126",
+      "lineColor": "#F06C9B",
+      "lineWidth": 1
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/0n650nid",
+      "editable": true,
+      "name": "card-accent-Citizen evidence",
+      "position": {
+        "left": 59,
+        "top": 221,
+        "width": 8,
+        "height": 233
+      },
+      "geometry": "rect",
+      "fillColor": "#F06C9B",
+      "lineColor": "#F06C9B",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/1ofmtszy",
+      "editable": true,
+      "name": "card-kicker-Citizen evidence",
+      "position": {
+        "left": 82,
+        "top": 237,
+        "width": 314,
+        "height": 20
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "01 · REPORT",
+      "style": {
+        "fontSize": 13.33,
+        "typeface": "Arial",
+        "color": "#F06C9B",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "01 · REPORT",
+          "style": {
+            "fontSize": 13.33,
+            "typeface": "Arial",
+            "color": "#F06C9B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "01 · REPORT",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#F06C9B",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/el4nyd07",
+      "editable": true,
+      "name": "card-heading-Citizen evidence",
+      "position": {
+        "left": 82,
+        "top": 263,
+        "width": 314,
+        "height": 32
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Citizen evidence",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Citizen evidence",
+          "style": {
+            "fontSize": 25.33,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Citizen evidence",
+              "fontSize": 25.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/zmx4rihs",
+      "editable": true,
+      "name": "card-copy-Citizen evidence",
+      "position": {
+        "left": 82,
+        "top": 302,
+        "width": 314,
+        "height": 140
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Photo upload with EXIF GPS fallback, a map pin and optional Telugu or English voice context.",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Photo upload with EXIF GPS fallback, a map pin and optional Telugu or English voice context.",
+          "style": {
+            "fontSize": 18.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Photo upload with EXIF GPS fallback, a map pin and optional Telugu or English voice context.",
+              "fontSize": 18.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/or6547i9",
+      "editable": true,
+      "name": "card-AI road triage",
+      "position": {
+        "left": 462,
+        "top": 220,
+        "width": 356,
+        "height": 235
+      },
+      "geometry": "roundRect",
+      "fillColor": "#202126",
+      "lineColor": "#FFD03F",
+      "lineWidth": 1
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/9sf6xczu",
+      "editable": true,
+      "name": "card-accent-AI road triage",
+      "position": {
+        "left": 463,
+        "top": 221,
+        "width": 8,
+        "height": 233
+      },
+      "geometry": "rect",
+      "fillColor": "#FFD03F",
+      "lineColor": "#FFD03F",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/jylgjq58",
+      "editable": true,
+      "name": "card-kicker-AI road triage",
+      "position": {
+        "left": 486,
+        "top": 237,
+        "width": 314,
+        "height": 20
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "02 · ASSESS",
+      "style": {
+        "fontSize": 13.33,
+        "typeface": "Arial",
+        "color": "#FFD03F",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "02 · ASSESS",
+          "style": {
+            "fontSize": 13.33,
+            "typeface": "Arial",
+            "color": "#FFD03F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "02 · ASSESS",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFD03F",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ixszalon",
+      "editable": true,
+      "name": "card-heading-AI road triage",
+      "position": {
+        "left": 486,
+        "top": 263,
+        "width": 314,
+        "height": 32
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "AI road triage",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI road triage",
+          "style": {
+            "fontSize": 25.33,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI road triage",
+              "fontSize": 25.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/5k3yl0ne",
+      "editable": true,
+      "name": "card-copy-AI road triage",
+      "position": {
+        "left": 486,
+        "top": 302,
+        "width": 314,
+        "height": 140
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Pothole validation, bounding box, scale-anchored size estimate, severity and failure cues.",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Pothole validation, bounding box, scale-anchored size estimate, severity and failure cues.",
+          "style": {
+            "fontSize": 18.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Pothole validation, bounding box, scale-anchored size estimate, severity and failure cues.",
+              "fontSize": 18.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/kzuhcv6t",
+      "editable": true,
+      "name": "card-Accountable repair",
+      "position": {
+        "left": 866,
+        "top": 220,
+        "width": 356,
+        "height": 235
+      },
+      "geometry": "roundRect",
+      "fillColor": "#202126",
+      "lineColor": "#1194E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/vu1gfq5c",
+      "editable": true,
+      "name": "card-accent-Accountable repair",
+      "position": {
+        "left": 867,
+        "top": 221,
+        "width": 8,
+        "height": 233
+      },
+      "geometry": "rect",
+      "fillColor": "#1194E8",
+      "lineColor": "#1194E8",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/atsz6lor",
+      "editable": true,
+      "name": "card-kicker-Accountable repair",
+      "position": {
+        "left": 890,
+        "top": 237,
+        "width": 314,
+        "height": 20
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "03 · ACT",
+      "style": {
+        "fontSize": 13.33,
+        "typeface": "Arial",
+        "color": "#1194E8",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "03 · ACT",
+          "style": {
+            "fontSize": 13.33,
+            "typeface": "Arial",
+            "color": "#1194E8",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "03 · ACT",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#1194E8",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/xwjyh0n2",
+      "editable": true,
+      "name": "card-heading-Accountable repair",
+      "position": {
+        "left": 890,
+        "top": 263,
+        "width": 314,
+        "height": 32
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Accountable repair",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Accountable repair",
+          "style": {
+            "fontSize": 25.33,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Accountable repair",
+              "fontSize": 25.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/wvah8v6x",
+      "editable": true,
+      "name": "card-copy-Accountable repair",
+      "position": {
+        "left": 890,
+        "top": 302,
+        "width": 314,
+        "height": 140
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Warranty and duplicate match, rain-aware priority, demo-safe notice, then before/after review.",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Warranty and duplicate match, rain-aware priority, demo-safe notice, then before/after review.",
+          "style": {
+            "fontSize": 18.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Warranty and duplicate match, rain-aware priority, demo-safe notice, then before/after review.",
+              "fontSize": 18.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/fq50ra5g",
+      "editable": true,
+      "name": "solution-note",
+      "position": {
+        "left": 75,
+        "top": 500,
+        "width": 1125,
+        "height": 48
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "One report carries its location, estimated repair scope and status through the full workflow.",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "One report carries its location, estimated repair scope and status through the full workflow.",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "One report carries its location, estimated repair scope and status through the full workflow.",
+              "fontSize": 21.33,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    }
+  ]
+}

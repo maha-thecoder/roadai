@@ -1,0 +1,1689 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/x8f69ofe",
+    "index": 5,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "backgroundColor": "rgba(255,255,255,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/p83mt83u",
+      "name": "Title and Content",
+      "type": "obj",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/vmhw7i1c",
+          "editable": false,
+          "name": "Title 1",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "Click to edit Master title style",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/ul8vyd0r",
+          "editable": false,
+          "name": "Content Placeholder 2",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master text styles",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master text styles"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second level"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third level"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth level"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth level"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/9kfe5sj6",
+          "editable": false,
+          "name": "Date Placeholder 3",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "11/28/2026",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "11/28/2026",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "11/28/2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/8j6dwnil",
+          "editable": false,
+          "name": "Footer Placeholder 4",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "@SIH Idea submission- Template",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "@SIH Idea submission- Template",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "@SIH Idea submission- Template"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/7ixw3i1g",
+          "editable": false,
+          "name": "Slide Number Placeholder 5",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "6",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "6",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "type": "master",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/ri5g3q5g",
+          "editable": false,
+          "name": "Title Placeholder 1",
+          "position": {
+            "left": 64,
+            "top": -5,
+            "width": 1152,
+            "height": 120
+          },
+          "geometry": "rect",
+          "lineWidth": 1,
+          "text": "Click to edit Master title style",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/6hwfu54v",
+          "editable": false,
+          "name": "Text Placeholder 2",
+          "position": {
+            "left": 64,
+            "top": 115,
+            "width": 1152,
+            "height": 528.17
+          },
+          "geometry": "rect",
+          "lineWidth": 1,
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "style": {
+            "anchor": 1,
+            "vertical": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master text styles",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master text styles",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/qxsr69kr",
+          "editable": false,
+          "name": "Date Placeholder 3",
+          "position": {
+            "left": 64,
+            "top": 667.33,
+            "width": 298.67,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "11/28/2026",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "11/28/2026",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "11/28/2026",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/ry1szulc",
+          "editable": false,
+          "name": "Footer Placeholder 4",
+          "position": {
+            "left": 437.33,
+            "top": 667.33,
+            "width": 405.33,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "@SIH Idea submission- Template",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "@SIH Idea submission- Template",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "@SIH Idea submission- Template",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/czu98z2x",
+          "editable": false,
+          "name": "Slide Number Placeholder 5",
+          "position": {
+            "left": 917.33,
+            "top": 667.33,
+            "width": 298.67,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "6",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "6",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "6",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/9k7m1w3i",
+      "editable": true,
+      "name": "Picture 3",
+      "position": {
+        "left": -46.46,
+        "top": -33.03,
+        "width": 1350.98,
+        "height": 759.93
+      },
+      "contentType": "image/png",
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 15960
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 15960
+      }
+    },
+    {
+      "order": 2,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/alg3a143",
+      "editable": true,
+      "name": "Picture 2",
+      "position": {
+        "left": -46.46,
+        "top": -42.62,
+        "width": 612.86,
+        "height": 144.81
+      },
+      "contentType": "image/png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "right": 0.62527,
+        "bottom": 0
+      },
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      }
+    },
+    {
+      "order": 3,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/8jyl8rmd",
+      "editable": true,
+      "name": "Picture 4",
+      "position": {
+        "left": 1077.39,
+        "top": -42.62,
+        "width": 227.13,
+        "height": 144.81
+      },
+      "contentType": "image/png",
+      "crop": {
+        "left": 0.86112,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      }
+    },
+    {
+      "order": 4,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/pc76hkr2",
+      "editable": true,
+      "name": "Title 1",
+      "position": {
+        "left": 92.06,
+        "top": 76.6,
+        "width": 1152,
+        "height": 120
+      },
+      "text": "RESEARCH AND REFERENCES",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 48,
+        "typeface": "Times New Roman",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "RESEARCH AND REFERENCES",
+          "runs": [
+            {
+              "index": 1,
+              "text": "RESEARCH AND REFERENCES",
+              "fontSize": 48,
+              "typeface": "Times New Roman",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/yhg7epsj",
+      "editable": true,
+      "name": "Rectangle 1",
+      "position": {
+        "left": -62.84,
+        "top": 673.85,
+        "width": 1380.65,
+        "height": 53.04
+      },
+      "geometry": "rect",
+      "fillColor": "#0070C0",
+      "lineWidth": 1,
+      "style": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      }
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ml07i9sv",
+      "editable": true,
+      "name": "Slide Number Placeholder 5",
+      "position": {
+        "left": 978.25,
+        "top": 680.84,
+        "width": 298.67,
+        "height": 38.33
+      },
+      "text": "6",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 21.33,
+        "typeface": "TradeGothic",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "6",
+          "runs": [
+            {
+              "index": 1,
+              "text": "6",
+              "fontSize": 21.33,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/7m98ru9g",
+      "editable": true,
+      "name": "Footer Placeholder 6",
+      "position": {
+        "left": 0,
+        "top": 681.67,
+        "width": 589.68,
+        "height": 38.33
+      },
+      "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 21.33,
+        "typeface": "TradeGothic",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+          "style": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+              "fontSize": 21.33,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/h4bupgn6",
+      "editable": true,
+      "name": "research-lead",
+      "position": {
+        "left": 74,
+        "top": 157,
+        "width": 1132,
+        "height": 34
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Product brief and primary service documentation used to define the prototype.",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Product brief and primary service documentation used to define the prototype.",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Product brief and primary service documentation used to define the prototype.",
+              "fontSize": 22.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "table",
+      "scope": "slide",
+      "id": "tb/fa103ulc",
+      "editable": true,
+      "position": {
+        "left": 54,
+        "top": 211,
+        "width": 1172,
+        "height": 328
+      },
+      "text": "Reference | Used for | Link\nRoadGuard AI project brief | Product flow, features and synthetic seed schema | Provided project brief\nGemini API documentation | Vision analysis, structured responses and copilot | ai.google.dev/gemini-api/docs\nOpenStreetMap Nominatim policy | Reverse-geocoding service requirements | operations.osmfoundation.org/policies/nominatim\nOpen-Meteo API docs | 48-hour precipitation probability lookup | open-meteo.com/en/docs\nExifR documentation | Image GPS metadata extraction | github.com/MikeKovarik/exifr",
+      "rows": 6,
+      "cols": 3,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "position": {
+            "left": 54,
+            "top": 211,
+            "width": 260,
+            "height": 54.67
+          },
+          "text": "Reference",
+          "fillColor": "#0879C9",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Reference",
+              "style": {
+                "fontSize": 16,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Reference",
+                  "fontSize": 16,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "position": {
+            "left": 314,
+            "top": 211,
+            "width": 430,
+            "height": 54.67
+          },
+          "text": "Used for",
+          "fillColor": "#0879C9",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Used for",
+              "style": {
+                "fontSize": 16,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Used for",
+                  "fontSize": 16,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "position": {
+            "left": 744,
+            "top": 211,
+            "width": 482,
+            "height": 54.67
+          },
+          "text": "Link",
+          "fillColor": "#0879C9",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Link",
+              "style": {
+                "fontSize": 16,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Link",
+                  "fontSize": 16,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 1,
+          "position": {
+            "left": 54,
+            "top": 265.67,
+            "width": 260,
+            "height": 54.67
+          },
+          "text": "RoadGuard AI project brief",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "RoadGuard AI project brief",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "RoadGuard AI project brief",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 2,
+          "position": {
+            "left": 314,
+            "top": 265.67,
+            "width": 430,
+            "height": 54.67
+          },
+          "text": "Product flow, features and synthetic seed schema",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Product flow, features and synthetic seed schema",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Product flow, features and synthetic seed schema",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 3,
+          "position": {
+            "left": 744,
+            "top": 265.67,
+            "width": 482,
+            "height": 54.67
+          },
+          "text": "Provided project brief",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Provided project brief",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Provided project brief",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 3,
+          "column": 1,
+          "position": {
+            "left": 54,
+            "top": 320.33,
+            "width": 260,
+            "height": 54.67
+          },
+          "text": "Gemini API documentation",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Gemini API documentation",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Gemini API documentation",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 3,
+          "column": 2,
+          "position": {
+            "left": 314,
+            "top": 320.33,
+            "width": 430,
+            "height": 54.67
+          },
+          "text": "Vision analysis, structured responses and copilot",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Vision analysis, structured responses and copilot",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Vision analysis, structured responses and copilot",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 3,
+          "position": {
+            "left": 744,
+            "top": 320.33,
+            "width": 482,
+            "height": 54.67
+          },
+          "text": "ai.google.dev/gemini-api/docs",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "ai.google.dev/gemini-api/docs",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "ai.google.dev/gemini-api/docs",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 4,
+          "column": 1,
+          "position": {
+            "left": 54,
+            "top": 375,
+            "width": 260,
+            "height": 54.67
+          },
+          "text": "OpenStreetMap Nominatim policy",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "OpenStreetMap Nominatim policy",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "OpenStreetMap Nominatim policy",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 4,
+          "column": 2,
+          "position": {
+            "left": 314,
+            "top": 375,
+            "width": 430,
+            "height": 54.67
+          },
+          "text": "Reverse-geocoding service requirements",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Reverse-geocoding service requirements",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Reverse-geocoding service requirements",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 4,
+          "column": 3,
+          "position": {
+            "left": 744,
+            "top": 375,
+            "width": 482,
+            "height": 54.67
+          },
+          "text": "operations.osmfoundation.org/policies/nominatim",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "operations.osmfoundation.org/policies/nominatim",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "operations.osmfoundation.org/policies/nominatim",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 5,
+          "column": 1,
+          "position": {
+            "left": 54,
+            "top": 429.67,
+            "width": 260,
+            "height": 54.67
+          },
+          "text": "Open-Meteo API docs",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Open-Meteo API docs",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Open-Meteo API docs",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 5,
+          "column": 2,
+          "position": {
+            "left": 314,
+            "top": 429.67,
+            "width": 430,
+            "height": 54.67
+          },
+          "text": "48-hour precipitation probability lookup",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "48-hour precipitation probability lookup",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "48-hour precipitation probability lookup",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 5,
+          "column": 3,
+          "position": {
+            "left": 744,
+            "top": 429.67,
+            "width": 482,
+            "height": 54.67
+          },
+          "text": "open-meteo.com/en/docs",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "open-meteo.com/en/docs",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "open-meteo.com/en/docs",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "row": 6,
+          "column": 1,
+          "position": {
+            "left": 54,
+            "top": 484.33,
+            "width": 260,
+            "height": 54.67
+          },
+          "text": "ExifR documentation",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "ExifR documentation",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "ExifR documentation",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "row": 6,
+          "column": 2,
+          "position": {
+            "left": 314,
+            "top": 484.33,
+            "width": 430,
+            "height": 54.67
+          },
+          "text": "Image GPS metadata extraction",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Image GPS metadata extraction",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Image GPS metadata extraction",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "row": 6,
+          "column": 3,
+          "position": {
+            "left": 744,
+            "top": 484.33,
+            "width": 482,
+            "height": 54.67
+          },
+          "text": "github.com/MikeKovarik/exifr",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "github.com/MikeKovarik/exifr",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "github.com/MikeKovarik/exifr",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/v2tcn650",
+      "editable": true,
+      "name": "registry-caveat",
+      "position": {
+        "left": 68,
+        "top": 573,
+        "width": 1144,
+        "height": 40
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Road and ticket examples in the deck are synthetic. No official Nellore road contract data was supplied.",
+      "style": {
+        "fontSize": 17.33,
+        "typeface": "Arial",
+        "color": "#FFD03F",
+        "bold": false,
+        "italic": false,
+        "alignment": "center",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Road and ticket examples in the deck are synthetic. No official Nellore road contract data was supplied.",
+          "style": {
+            "fontSize": 17.33,
+            "typeface": "Arial",
+            "color": "#FFD03F",
+            "bold": false,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Road and ticket examples in the deck are synthetic. No official Nellore road contract data was supplied.",
+              "fontSize": 17.33,
+              "typeface": "Arial",
+              "color": "#FFD03F",
+              "bold": false,
+              "alignment": "center",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    }
+  ]
+}

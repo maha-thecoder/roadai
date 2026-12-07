@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+const file='app/dashboard/page.tsx';
+let source=await fs.readFile(file,'utf8');
+source=source.replace("Wallet,'Estimated avoided spend',\u0060₹${(complaints.filter((c:Complaint)=>c.duplicateOf).length*250000).toLocaleString('en-IN')}\u0060,'Duplicate prevention'","Wallet,'Duplicate-linked',summary.duplicates,'Related reports'");
+source=source.replace('Warranty defects by contractor','Reported warranty defects · synthetic demo registry');
+source=source.replace('{c.totalFailures} defects','{c.totalFailures} reports');
+source=source.replace('Damaged area <b className="text-slate-300">{c.totalDamagedAreaSqM.toFixed(2)} m²</b>','Seeded area <b className="text-slate-300">{c.totalDamagedAreaSqM.toFixed(2)} m²</b>');
+source=source.replace('<span>Public spend saved <b className="text-mint">₹{c.publicMoneySaved.toLocaleString(\'en-IN\')}</b></span>','<span>Measured area entries <b className="text-slate-300">{c.totalDamagedAreaSqM>0?\'Seed data\':\'None\'}</b></span>');
+source=source.replace('<th className="pb-3">Severity</th>','<th className="pb-3">Detection / demo value</th>');
+source=source.replace('{c.severityScore}/10 <span className="text-slate-600">· {c.sizeClass}</span>','{c.detectionConfidence!==undefined&&c.detectionConfidence!==null?\u0060Model ${(c.detectionConfidence*100).toFixed(1)}%\u0060:c.severityScore!==null?\u0060Demo ${c.severityScore}/10\u0060:\'Unrated\'} <span className="text-slate-600">· {c.imageCoveragePercent!==undefined&&c.imageCoveragePercent!==null?\u0060${c.imageCoveragePercent.toFixed(1)}% image\u0060:c.sizeClass}</span>');
+await fs.writeFile(file,source,'utf8');

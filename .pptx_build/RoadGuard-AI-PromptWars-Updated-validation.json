@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "391f067bc4657fb2895dcbae76fb05cb34824c560205144176efd8703664be8f",
+  "byteCount": 1070068,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 6,
+    "relationship_part_count": 27,
+    "slide_count": 6,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 152,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 134,
+        "Calibri": 13,
+        "Times New Roman": 5
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1
+    },
+    "slide_count": 6,
+    "slide_size_in": [
+      13.3333,
+      7.5
+    ],
+    "speaker_notes_slides_checked": 6,
+    "subtitle_rules": {
+      "checked_slides": 6,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 24,
+    "warnings": [
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "18",
+        "object_kind": "pic",
+        "slide": 1
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "4",
+        "object_kind": "pic",
+        "slide": 2
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "3",
+        "object_kind": "pic",
+        "slide": 2
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "5",
+        "object_kind": "pic",
+        "slide": 2
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "2",
+        "object_kind": "sp",
+        "slide": 2
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "4",
+        "object_kind": "pic",
+        "slide": 3
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "3",
+        "object_kind": "pic",
+        "slide": 3
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "5",
+        "object_kind": "pic",
+        "slide": 3
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "8",
+        "object_kind": "sp",
+        "slide": 3
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "4",
+        "object_kind": "pic",
+        "slide": 4
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "3",
+        "object_kind": "pic",
+        "slide": 4
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "5",
+        "object_kind": "pic",
+        "slide": 4
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "2",
+        "object_kind": "sp",
+        "slide": 4
+      },
+      {
+        "available_bottom_in": 6.0521,
+        "columns": 3,
+        "declared_bottom_in": 5.9646,
+        "estimated_native_bottom_in": 6.5946,
+        "footer_object_ids": [
+          "12",
+          "13",
+          "14"
+        ],
+        "kind": "native_table_overflow",
+        "overflow_in": 0.5425,
+        "rows": 10,
+        "slide": 4,
+        "table_id": "11"
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "4",
+        "object_kind": "pic",
+        "slide": 5
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "3",
+        "object_kind": "pic",
+        "slide": 5
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "5",
+        "object_kind": "pic",
+        "slide": 5
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "7",
+        "object_kind": "sp",
+        "slide": 5
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "32",
+        "object_kind": "graphicFrame",
+        "slide": 5
+      },
+      {
+        "available_bottom_in": 6.5312,
+        "columns": 4,
+        "declared_bottom_in": 6.4271,
+        "estimated_native_bottom_in": 6.5896,
+        "footer_object_ids": [
+          "33"
+        ],
+        "kind": "native_table_overflow",
+        "overflow_in": 0.0583,
+        "rows": 6,
+        "slide": 5,
+        "table_id": "32"
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "4",
+        "object_kind": "pic",
+        "slide": 6
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "3",
+        "object_kind": "pic",
+        "slide": 6
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "5",
+        "object_kind": "pic",
+        "slide": 6
+      },
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "2",
+        "object_kind": "sp",
+        "slide": 6
+      }
+    ],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 152,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 134,
+        "Calibri": 13,
+        "Times New Roman": 5
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial",
+        "Calibri",
+        "Times New Roman"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "fontSelection": {
+    "basis": "reference",
+    "approvedFamilies": [
+      "Times New Roman",
+      "Arial",
+      "Calibri"
+    ],
+    "scriptFonts": {},
+    "userRequestQuoteSha256": null,
+    "referenceSha256": "a6943a62c90faa07d709046299d7309e75c8af04ad3e7f877079b574faab19b0",
+    "referenceFontsVerifiedInEncodedText": true,
+    "chart_workbook_text_uses": {},
+    "checked_text_script_count": 152,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+    ],
+    "observed_font_use_counts": {
+      "Arial": 134,
+      "Calibri": 13,
+      "Times New Roman": 5
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "Arial",
+      "Calibri",
+      "Times New Roman"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 6,
+    "sha256": "391f067bc4657fb2895dcbae76fb05cb34824c560205144176efd8703664be8f",
+    "runtimeNodeModules": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules",
+    "nodeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 3,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 4,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 5,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 6,
+        "table": 1
+      }
+    ],
+    "slide_count": 6,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 0,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "391f067bc4657fb2895dcbae76fb05cb34824c560205144176efd8703664be8f",
+    "review_items": [],
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 6,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--cover-role",
+    "preserve",
+    "--expected-slide-size-emu",
+    "12192000,6858000",
+    "--validate-bullet-geometry",
+    "--require-native-table-slide",
+    "4",
+    "--require-native-table-slide",
+    "5",
+    "--require-native-table-slide",
+    "6",
+    "--cover-exhibit-source",
+    "C:\\Users\\suraj\\.codex\\.chatgpt-projects\\g-p-6b104be9d98881918ea2f9e8eb3455ea\\roadguard_pptx\\RoadGuard-AI-PromptWars-Final.pptx",
+    "--expected-slide-count",
+    "6",
+    "--require-semantic-heading-punctuation",
+    "--approved-font-family",
+    "Times New Roman",
+    "--approved-font-family",
+    "Arial",
+    "--approved-font-family",
+    "Calibri",
+    "--check-subtitle-rules"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [],
+    "detectedChartCount": 0,
+    "targetApplication": null,
+    "sourceChartOwnersExplicitlyDeclared": false,
+    "validatorRan": false,
+    "passed": true
+  }
+}

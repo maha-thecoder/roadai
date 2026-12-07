@@ -1,0 +1,954 @@
+[
+  {
+    "id": "sl/y90nupkv",
+    "index": 0,
+    "layout": {
+      "id": "ly/ux4ruhcv",
+      "name": "Title Slide"
+    },
+    "title": "Community Name",
+    "elements": [
+      {
+        "id": "sh/3qxwn2x8",
+        "kind": "textbox",
+        "name": "TextBox 16",
+        "text": "\n\nCommunity Name\n\n",
+        "position": {
+          "left": 239.01,
+          "top": 262.66,
+          "width": 847.83,
+          "height": 155.1
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "im/nidwzydc",
+        "kind": "image",
+        "name": "Picture 17",
+        "position": {
+          "left": -26.18,
+          "top": -26.18,
+          "width": 1321.31,
+          "height": 752.41
+        }
+      },
+      {
+        "id": "sh/wn6dc7eh",
+        "kind": "textbox",
+        "name": "TextBox 9",
+        "text": "Name - \nProblem Statement Title - \nTheme -",
+        "position": {
+          "left": 47.45,
+          "top": 358.24,
+          "width": 622,
+          "height": 230.31
+        },
+        "style": {
+          "fontSize": 32,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "justify"
+        }
+      },
+      {
+        "id": "sh/e94v2hon",
+        "kind": "textbox",
+        "name": "TextBox 22",
+        "text": "NARAYANA!",
+        "position": {
+          "left": 567.59,
+          "top": 179.92,
+          "width": 473.4,
+          "height": 80.78
+        },
+        "style": {
+          "fontSize": 58.67,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/547294r6",
+        "kind": "textbox",
+        "name": "TextBox 1",
+        "text": "TITLE PAGE",
+        "position": {
+          "left": 485.84,
+          "top": 50.43,
+          "width": 473.4,
+          "height": 80.78
+        },
+        "style": {
+          "fontSize": 58.67,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/hwbqtkby",
+    "index": 1,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "title": "IDEA TITLE",
+    "elements": [
+      {
+        "id": "im/6d8jed0r",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "sh/dkvmpszm",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "IDEA TITLE",
+        "position": {
+          "left": 19.21,
+          "top": 27.2,
+          "width": 1152,
+          "height": 67.2
+        },
+        "style": {
+          "fontSize": 48,
+          "typeface": "Times New Roman",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/qx4nud0b",
+        "kind": "textbox",
+        "name": "TextBox 8",
+        "text": "Proposed Solution (Describe your Idea/Solution/Prototype)\n\n\nDetailed explanation of the proposed solution\n How it addresses the problem\nInnovation and uniqueness of the solution ",
+        "position": {
+          "left": 0,
+          "top": 216.79,
+          "width": 1280,
+          "height": 261.73
+        },
+        "style": {
+          "fontSize": 42.67,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "im/lczil8jm",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/7eh0ny1c",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/9072xkry",
+        "kind": "shape",
+        "name": "Rectangle 1",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/x4r21kru",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "2",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/w3i1sfa9",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission- Template",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/ofy9wn61",
+    "index": 2,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "title": "TECHNICAL APPROACH",
+    "elements": [
+      {
+        "id": "im/7ut4nih0",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/gzm507ih",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/6tknud0f",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/n6ls3alk",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "TECHNICAL APPROACH",
+        "position": {
+          "left": 36.63,
+          "top": 51.49,
+          "width": 1184.8,
+          "height": 84.51
+        },
+        "style": {
+          "fontSize": 48,
+          "typeface": "Times New Roman",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/n2l4fq98",
+        "kind": "textbox",
+        "name": "TextBox 8",
+        "text": "Technologies to be used (e.g. programming languages, frameworks, hardware)\nMethodology and process for implementation (Flow Charts/Images/ working prototype)",
+        "position": {
+          "left": 102,
+          "top": 223.9,
+          "width": 1013.39,
+          "height": 190.64
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "alignment": "justify"
+        }
+      },
+      {
+        "id": "sh/m5cra54z",
+        "kind": "shape",
+        "name": "Rectangle 7",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/m1c3mlsn",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "3",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/943mhgre",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission- Template",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "title": "FEASIBILITY AND VIABILITY",
+    "elements": [
+      {
+        "id": "im/q1sbal07",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/p0ju1gjm",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/b2lc3q1s",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/sna103ap",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "FEASIBILITY AND VIABILITY",
+        "position": {
+          "left": 64,
+          "top": 42.19,
+          "width": 1152,
+          "height": 120
+        },
+        "style": {
+          "fontSize": 48,
+          "typeface": "Times New Roman",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/3ihk3et8",
+        "kind": "textbox",
+        "name": "TextBox 8",
+        "text": "Analysis of the feasibility of the idea\nPotential challenges and risks\nStrategies for overcoming these challenges",
+        "position": {
+          "left": 64,
+          "top": 313.19,
+          "width": 985.33,
+          "height": 145.41
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "alignment": "justify"
+        }
+      },
+      {
+        "id": "sh/1cj2d8b6",
+        "kind": "shape",
+        "name": "Rectangle 1",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/doj29oba",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "4",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/ih8ju9sn",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission- Template",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/i107q5of",
+    "index": 4,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "title": "IMPACT AND BENEFITS",
+    "elements": [
+      {
+        "id": "im/ulsbm18f",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/tkjutw7u",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/vm1cv6p0",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/dgbulwnm",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "IMPACT AND BENEFITS",
+        "position": {
+          "left": 46.4,
+          "top": 67.7,
+          "width": 1152,
+          "height": 120
+        },
+        "style": {
+          "fontSize": 48,
+          "typeface": "Times New Roman",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/l4bupwny",
+        "kind": "textbox",
+        "name": "TextBox 8",
+        "text": "Potential impact on the target audience\nBenefits of the solution (social, economic, environmental, etc.)",
+        "position": {
+          "left": 46.4,
+          "top": 338.7,
+          "width": 985.33,
+          "height": 145.41
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "alignment": "justify"
+        }
+      },
+      {
+        "id": "sh/032tgr6d",
+        "kind": "shape",
+        "name": "Rectangle 6",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6dcr65o",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "5",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/m5kbi1oj",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission- Template",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/x8f69ofe",
+    "index": 5,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "title": "RESEARCH  AND REFERENCES",
+    "elements": [
+      {
+        "id": "im/9k7m1w3i",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/alg3a143",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/8jyl8rmd",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/pc76hkr2",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "RESEARCH  AND REFERENCES",
+        "position": {
+          "left": 92.06,
+          "top": 76.6,
+          "width": 1152,
+          "height": 120
+        },
+        "style": {
+          "fontSize": 48,
+          "typeface": "Times New Roman",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/h4bupgn6",
+        "kind": "textbox",
+        "name": "TextBox 8",
+        "text": "Details / Links of the reference and research work",
+        "position": {
+          "left": 170.46,
+          "top": 278.77,
+          "width": 985.33,
+          "height": 54.93
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "alignment": "justify"
+        }
+      },
+      {
+        "id": "sh/yhg7epsj",
+        "kind": "shape",
+        "name": "Rectangle 1",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ml07i9sv",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "6",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/7m98ru9g",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission- Template",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/gnmp4jqx",
+    "index": 6,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "title": "7",
+    "elements": [
+      {
+        "id": "im/jq14rap8",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/wnalgv6x",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/ips3i5on",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/cb2tkvap",
+        "kind": "shape",
+        "name": "Rectangle 1",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/kzmdova1",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "7",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/l0vuh0rm",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission- Template",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/a9ojq5kz",
+        "kind": "textbox",
+        "name": "Title 10",
+        "text": "IMPORTANT INSTRUCTIONS",
+        "position": {
+          "left": 64,
+          "top": 29.79,
+          "width": 1152,
+          "height": 120
+        },
+        "style": {
+          "fontSize": 58.67,
+          "typeface": "TradeGothic",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/cbq1sv25",
+        "kind": "shape",
+        "name": "Round Diagonal Corner Rectangle 2",
+        "position": {
+          "left": 0,
+          "top": 171.68,
+          "width": 1273.76,
+          "height": 469.82
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/25ojml43",
+        "kind": "textbox",
+        "name": "Google Shape;100;p3",
+        "text": "Kindly keep the maximum slide limit to six (6). ( Excluding the title slide) \nTry to avoid paragraphs and present your ideas in points /diagrams / Infographics /pictures \nKeep your explanation precise and easy to understand\nThe idea should be unique and novel. \nYou can only use the provided template for making the PPT without changing the idea details/pointers.\nSave the file as a PDF and upload it to the Hack2Skills portal. No PPT, Word Doc, or any other format will be supported.\n\nNote: You can delete this slide (Important Pointers) when you upload your idea details on the Hack2Skills portal.\n",
+        "position": {
+          "left": 38.62,
+          "top": 201.1,
+          "width": 1235.14,
+          "height": 427.33
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#000000",
+          "bold": true,
+          "alignment": "justify"
+        }
+      },
+      {
+        "id": "sh/o761ov2t",
+        "kind": "textbox",
+        "name": "TextBox 16",
+        "text": "Please ensure below pointers are met while submitting the Idea PPT:",
+        "position": {
+          "left": 63.24,
+          "top": 124.08,
+          "width": 1003.43,
+          "height": 35.87
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Arial",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "justify"
+        }
+      }
+    ]
+  }
+]

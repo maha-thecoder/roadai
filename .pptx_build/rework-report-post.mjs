@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+const file='app/page.tsx';let source=await fs.readFile(file,'utf8');
+const old="const photoDataUrl=await toDataUrl(file);const fr=await fetch('/api/file-complaint',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({analysis:detected.analysis,analysisToken:detected.analysisToken,...loc,transcript,noticeDraft,photoDataUrl})}),out=await fr.json();";
+const replacement="const report=new FormData();report.append('image',file,file.name||'road-photo');report.append('analysis',JSON.stringify(detected.analysis));report.append('analysisToken',detected.analysisToken);report.append('lat',String(loc.lat));report.append('lng',String(loc.lng));report.append('source',loc.source);report.append('transcript',transcript);report.append('noticeDraft',noticeDraft);const fr=await fetch('/api/file-complaint',{method:'POST',body:report}),out=await fr.json();";
+if(!source.includes(old))throw new Error('Could not locate report upload request.');
+source=source.replace(old,replacement);
+source=source.replace("async function toDataUrl(file:File){return new Promise<string>((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(String(r.result));r.onerror=reject;r.readAsDataURL(file)})}\n",'');
+source=source.replace(",[analysisToken,setAnalysisToken]=useState('')",'');
+source=source.replace("setAnalysisToken('');",'');
+source=source.replace("setAnalysisToken(detected.analysisToken);",'');
+source=source.replace('accept="image/*" capture="environment"','accept="image/jpeg,image/png,image/webp" capture="environment"');
+await fs.writeFile(file,source,'utf8');

@@ -1,0 +1,1961 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "layout": {
+      "id": "ly/p83mt83u",
+      "name": "Title and Content"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "backgroundColor": "rgba(255,255,255,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/p83mt83u",
+      "name": "Title and Content",
+      "type": "obj",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/vmhw7i1c",
+          "editable": false,
+          "name": "Title 1",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "Click to edit Master title style",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/ul8vyd0r",
+          "editable": false,
+          "name": "Content Placeholder 2",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master text styles",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master text styles"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second level"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third level"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth level"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth level"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/9kfe5sj6",
+          "editable": false,
+          "name": "Date Placeholder 3",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "11/28/2026",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "11/28/2026",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "11/28/2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/8j6dwnil",
+          "editable": false,
+          "name": "Footer Placeholder 4",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "@SIH Idea submission- Template",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "@SIH Idea submission- Template",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "@SIH Idea submission- Template"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "kind": "textbox",
+          "scope": "layout",
+          "id": "sh/7ixw3i1g",
+          "editable": false,
+          "name": "Slide Number Placeholder 5",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 0,
+            "height": 0
+          },
+          "text": "4",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "4",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "type": "master",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/ri5g3q5g",
+          "editable": false,
+          "name": "Title Placeholder 1",
+          "position": {
+            "left": 64,
+            "top": -5,
+            "width": 1152,
+            "height": 120
+          },
+          "geometry": "rect",
+          "lineWidth": 1,
+          "text": "Click to edit Master title style",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master title style",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master title style",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/6hwfu54v",
+          "editable": false,
+          "name": "Text Placeholder 2",
+          "position": {
+            "left": 64,
+            "top": 115,
+            "width": 1152,
+            "height": 528.17
+          },
+          "geometry": "rect",
+          "lineWidth": 1,
+          "text": "Click to edit Master text styles\nSecond level\nThird level\nFourth level\nFifth level",
+          "style": {
+            "anchor": 1,
+            "vertical": 1,
+            "verticalAlignment": "top",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Click to edit Master text styles",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Click to edit Master text styles",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "Second level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Second level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "Third level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Third level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "Fourth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fourth level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "Fifth level",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Fifth level",
+                  "anchor": 1,
+                  "vertical": 1,
+                  "verticalAlignment": "top",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/qxsr69kr",
+          "editable": false,
+          "name": "Date Placeholder 3",
+          "position": {
+            "left": 64,
+            "top": 667.33,
+            "width": 298.67,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "11/28/2026",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "11/28/2026",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "11/28/2026",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/ry1szulc",
+          "editable": false,
+          "name": "Footer Placeholder 4",
+          "position": {
+            "left": 437.33,
+            "top": 667.33,
+            "width": 405.33,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "@SIH Idea submission- Template",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "@SIH Idea submission- Template",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "@SIH Idea submission- Template",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "kind": "textbox",
+          "scope": "master",
+          "id": "sh/czu98z2x",
+          "editable": false,
+          "name": "Slide Number Placeholder 5",
+          "position": {
+            "left": 917.33,
+            "top": 667.33,
+            "width": 298.67,
+            "height": 38.33
+          },
+          "geometry": "rect",
+          "text": "4",
+          "style": {
+            "anchor": 2,
+            "vertical": 1,
+            "verticalAlignment": "middle",
+            "wrap": "square",
+            "insets": {
+              "top": 4.8,
+              "right": 9.6,
+              "bottom": 4.8,
+              "left": 9.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "4",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "4",
+                  "anchor": 2,
+                  "vertical": 1,
+                  "verticalAlignment": "middle",
+                  "wrap": "square",
+                  "insets": {
+                    "top": 4.8,
+                    "right": 9.6,
+                    "bottom": 4.8,
+                    "left": 9.6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/q1sbal07",
+      "editable": true,
+      "name": "Picture 3",
+      "position": {
+        "left": -46.46,
+        "top": -33.03,
+        "width": 1350.98,
+        "height": 759.93
+      },
+      "contentType": "image/png",
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 15960
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 15960
+      }
+    },
+    {
+      "order": 2,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/p0ju1gjm",
+      "editable": true,
+      "name": "Picture 2",
+      "position": {
+        "left": -46.46,
+        "top": -42.62,
+        "width": 612.86,
+        "height": 144.81
+      },
+      "contentType": "image/png",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "right": 0.62527,
+        "bottom": 0
+      },
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      }
+    },
+    {
+      "order": 3,
+      "kind": "image",
+      "scope": "slide",
+      "id": "im/b2lc3q1s",
+      "editable": true,
+      "name": "Picture 4",
+      "position": {
+        "left": 1077.39,
+        "top": -42.62,
+        "width": 227.13,
+        "height": 144.81
+      },
+      "contentType": "image/png",
+      "crop": {
+        "left": 0.86112,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "asset": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      },
+      "fillImage": {
+        "contentType": "image/png",
+        "byteLength": 11411
+      }
+    },
+    {
+      "order": 4,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/sna103ap",
+      "editable": true,
+      "name": "Title 1",
+      "position": {
+        "left": 64,
+        "top": 42.19,
+        "width": 1152,
+        "height": 120
+      },
+      "geometry": "rect",
+      "lineWidth": 1,
+      "text": "FEASIBILITY AND VIABILITY",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 48,
+        "typeface": "Times New Roman",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "FEASIBILITY AND VIABILITY",
+          "runs": [
+            {
+              "index": 1,
+              "text": "FEASIBILITY AND VIABILITY",
+              "anchor": 2,
+              "vertical": 1,
+              "fontSize": 48,
+              "typeface": "Times New Roman",
+              "color": "#FFFFFF",
+              "bold": true,
+              "verticalAlignment": "middle",
+              "wrap": "square",
+              "insets": {
+                "top": 4.8,
+                "right": 9.6,
+                "bottom": 4.8,
+                "left": 9.6
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/1cj2d8b6",
+      "editable": true,
+      "name": "Rectangle 1",
+      "position": {
+        "left": -62.84,
+        "top": 673.85,
+        "width": 1380.65,
+        "height": 53.04
+      },
+      "geometry": "rect",
+      "fillColor": "#0070C0",
+      "lineWidth": 1,
+      "style": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "#000000",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      }
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/doj29oba",
+      "editable": true,
+      "name": "Slide Number Placeholder 5",
+      "position": {
+        "left": 978.25,
+        "top": 680.84,
+        "width": 298.67,
+        "height": 38.33
+      },
+      "text": "4",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 21.33,
+        "typeface": "TradeGothic",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "wrap": "square",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "4",
+          "runs": [
+            {
+              "index": 1,
+              "text": "4",
+              "fontSize": 21.33,
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ih8ju9sn",
+      "editable": true,
+      "name": "Footer Placeholder 6",
+      "position": {
+        "left": 0,
+        "top": 681.67,
+        "width": 589.68,
+        "height": 38.33
+      },
+      "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+      "style": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 21.33,
+        "typeface": "TradeGothic",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+          "style": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+              "fontSize": 21.33,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/kbm987y5",
+      "editable": true,
+      "name": "feasibility-lead",
+      "position": {
+        "left": 70,
+        "top": 151,
+        "width": 1140,
+        "height": 34
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "The demo runs without a database server; live AI and email need configured services.",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The demo runs without a database server; live AI and email need configured services.",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "The demo runs without a database server; live AI and email need configured services.",
+              "fontSize": 22.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "table",
+      "scope": "slide",
+      "id": "tb/etsvmp0j",
+      "editable": true,
+      "position": {
+        "left": 64,
+        "top": 203,
+        "width": 1152,
+        "height": 256
+      },
+      "text": "Workstream | Demo-ready path | Dependency / safeguard\nCitizen intake | Browser upload, EXIF, geolocation, map pin | Location permission; show source and let users repin\nAI assessment | Gemini Vision with validated JSON | API key; label estimates as scale-anchored\nWarranty + weather | Synthetic DLP registry, Nominatim, Open-Meteo | Registry is illustrative; verify contracts before use\nNotices + records | JSON persistence and simulated outbox | SMTP optional; send only to configured demo inbox",
+      "rows": 5,
+      "cols": 3,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "position": {
+            "left": 64,
+            "top": 203,
+            "width": 210,
+            "height": 51.2
+          },
+          "text": "Workstream",
+          "fillColor": "#0879C9",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Workstream",
+              "style": {
+                "fontSize": 16,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Workstream",
+                  "fontSize": 16,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "position": {
+            "left": 274,
+            "top": 203,
+            "width": 430,
+            "height": 51.2
+          },
+          "text": "Demo-ready path",
+          "fillColor": "#0879C9",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Demo-ready path",
+              "style": {
+                "fontSize": 16,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Demo-ready path",
+                  "fontSize": 16,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "position": {
+            "left": 704,
+            "top": 203,
+            "width": 512,
+            "height": 51.2
+          },
+          "text": "Dependency / safeguard",
+          "fillColor": "#0879C9",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Dependency / safeguard",
+              "style": {
+                "fontSize": 16,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": true
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Dependency / safeguard",
+                  "fontSize": 16,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 1,
+          "position": {
+            "left": 64,
+            "top": 254.2,
+            "width": 210,
+            "height": 51.2
+          },
+          "text": "Citizen intake",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Citizen intake",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Citizen intake",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 2,
+          "position": {
+            "left": 274,
+            "top": 254.2,
+            "width": 430,
+            "height": 51.2
+          },
+          "text": "Browser upload, EXIF, geolocation, map pin",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Browser upload, EXIF, geolocation, map pin",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Browser upload, EXIF, geolocation, map pin",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 3,
+          "position": {
+            "left": 704,
+            "top": 254.2,
+            "width": 512,
+            "height": 51.2
+          },
+          "text": "Location permission; show source and let users repin",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Location permission; show source and let users repin",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Location permission; show source and let users repin",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 3,
+          "column": 1,
+          "position": {
+            "left": 64,
+            "top": 305.4,
+            "width": 210,
+            "height": 51.2
+          },
+          "text": "AI assessment",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "AI assessment",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "AI assessment",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 3,
+          "column": 2,
+          "position": {
+            "left": 274,
+            "top": 305.4,
+            "width": 430,
+            "height": 51.2
+          },
+          "text": "Gemini Vision with validated JSON",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Gemini Vision with validated JSON",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Gemini Vision with validated JSON",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 3,
+          "position": {
+            "left": 704,
+            "top": 305.4,
+            "width": 512,
+            "height": 51.2
+          },
+          "text": "API key; label estimates as scale-anchored",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "API key; label estimates as scale-anchored",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "API key; label estimates as scale-anchored",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 4,
+          "column": 1,
+          "position": {
+            "left": 64,
+            "top": 356.6,
+            "width": 210,
+            "height": 51.2
+          },
+          "text": "Warranty + weather",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Warranty + weather",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Warranty + weather",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "row": 4,
+          "column": 2,
+          "position": {
+            "left": 274,
+            "top": 356.6,
+            "width": 430,
+            "height": 51.2
+          },
+          "text": "Synthetic DLP registry, Nominatim, Open-Meteo",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Synthetic DLP registry, Nominatim, Open-Meteo",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Synthetic DLP registry, Nominatim, Open-Meteo",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 4,
+          "column": 3,
+          "position": {
+            "left": 704,
+            "top": 356.6,
+            "width": 512,
+            "height": 51.2
+          },
+          "text": "Registry is illustrative; verify contracts before use",
+          "fillColor": "#1B1E25",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Registry is illustrative; verify contracts before use",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Registry is illustrative; verify contracts before use",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 5,
+          "column": 1,
+          "position": {
+            "left": 64,
+            "top": 407.8,
+            "width": 210,
+            "height": 51.2
+          },
+          "text": "Notices + records",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "Notices + records",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "Notices + records",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "row": 5,
+          "column": 2,
+          "position": {
+            "left": 274,
+            "top": 407.8,
+            "width": 430,
+            "height": 51.2
+          },
+          "text": "JSON persistence and simulated outbox",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "JSON persistence and simulated outbox",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "JSON persistence and simulated outbox",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 5,
+          "column": 3,
+          "position": {
+            "left": 704,
+            "top": 407.8,
+            "width": 512,
+            "height": 51.2
+          },
+          "text": "SMTP optional; send only to configured demo inbox",
+          "fillColor": "#242831",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": false
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "SMTP optional; send only to configured demo inbox",
+              "style": {
+                "fontSize": 14.67,
+                "typeface": "Arial",
+                "color": "#FFFFFF",
+                "bold": false
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "SMTP optional; send only to configured demo inbox",
+                  "fontSize": 14.67,
+                  "typeface": "Arial",
+                  "color": "#FFFFFF",
+                  "bold": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/i94r6xgz",
+      "editable": true,
+      "name": "card-Photo estimates can be imprecise",
+      "position": {
+        "left": 64,
+        "top": 480,
+        "width": 548,
+        "height": 148
+      },
+      "geometry": "roundRect",
+      "fillColor": "#202126",
+      "lineColor": "#FFD03F",
+      "lineWidth": 1
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/jadsz2xk",
+      "editable": true,
+      "name": "card-accent-Photo estimates can be imprecise",
+      "position": {
+        "left": 65,
+        "top": 481,
+        "width": 8,
+        "height": 146
+      },
+      "geometry": "rect",
+      "fillColor": "#FFD03F",
+      "lineColor": "#FFD03F",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/w72947yt",
+      "editable": true,
+      "name": "card-kicker-Photo estimates can be imprecise",
+      "position": {
+        "left": 88,
+        "top": 497,
+        "width": 506,
+        "height": 20
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "MAIN RISK",
+      "style": {
+        "fontSize": 13.33,
+        "typeface": "Arial",
+        "color": "#FFD03F",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "MAIN RISK",
+          "style": {
+            "fontSize": 13.33,
+            "typeface": "Arial",
+            "color": "#FFD03F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "MAIN RISK",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFD03F",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/x8vaxsfe",
+      "editable": true,
+      "name": "card-heading-Photo estimates can be imprecise",
+      "position": {
+        "left": 88,
+        "top": 523,
+        "width": 506,
+        "height": 32
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Photo estimates can be imprecise",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Photo estimates can be imprecise",
+          "style": {
+            "fontSize": 25.33,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Photo estimates can be imprecise",
+              "fontSize": 25.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/a5kr2xg3",
+      "editable": true,
+      "name": "card-copy-Photo estimates can be imprecise",
+      "position": {
+        "left": 88,
+        "top": 562,
+        "width": 506,
+        "height": 53
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Use for triage only. Confirm dimensions and depth in the field.",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Use for triage only. Confirm dimensions and depth in the field.",
+          "style": {
+            "fontSize": 18.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Use for triage only. Confirm dimensions and depth in the field.",
+              "fontSize": 18.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/v6tsv2xo",
+      "editable": true,
+      "name": "card-Replace synthetic records",
+      "position": {
+        "left": 668,
+        "top": 480,
+        "width": 548,
+        "height": 148
+      },
+      "geometry": "roundRect",
+      "fillColor": "#202126",
+      "lineColor": "#1194E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/g36tgryd",
+      "editable": true,
+      "name": "card-accent-Replace synthetic records",
+      "position": {
+        "left": 669,
+        "top": 481,
+        "width": 8,
+        "height": 146
+      },
+      "geometry": "rect",
+      "fillColor": "#1194E8",
+      "lineColor": "#1194E8",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/h4fa9wfy",
+      "editable": true,
+      "name": "card-kicker-Replace synthetic records",
+      "position": {
+        "left": 692,
+        "top": 497,
+        "width": 506,
+        "height": 20
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "SCALE-UP PATH",
+      "style": {
+        "fontSize": 13.33,
+        "typeface": "Arial",
+        "color": "#1194E8",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SCALE-UP PATH",
+          "style": {
+            "fontSize": 13.33,
+            "typeface": "Arial",
+            "color": "#1194E8",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SCALE-UP PATH",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#1194E8",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/p0batw72",
+      "editable": true,
+      "name": "card-heading-Replace synthetic records",
+      "position": {
+        "left": 692,
+        "top": 523,
+        "width": 506,
+        "height": 32
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Replace synthetic records",
+      "style": {
+        "fontSize": 25.33,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Replace synthetic records",
+          "style": {
+            "fontSize": 25.33,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Replace synthetic records",
+              "fontSize": 25.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/oz29krqh",
+      "editable": true,
+      "name": "card-copy-Replace synthetic records",
+      "position": {
+        "left": 692,
+        "top": 562,
+        "width": 506,
+        "height": 53
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Connect verified road contracts and durable storage before deployment.",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Arial",
+        "color": "#CFD7E2",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 2,
+          "right": 3,
+          "bottom": 2,
+          "left": 3
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Connect verified road contracts and durable storage before deployment.",
+          "style": {
+            "fontSize": 18.67,
+            "typeface": "Arial",
+            "color": "#CFD7E2",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Connect verified road contracts and durable storage before deployment.",
+              "fontSize": 18.67,
+              "typeface": "Arial",
+              "color": "#CFD7E2",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 2,
+                "right": 3,
+                "bottom": 2,
+                "left": 3
+              }
+            }
+          ],
+          "marginLeft": 0
+        }
+      ]
+    }
+  ]
+}

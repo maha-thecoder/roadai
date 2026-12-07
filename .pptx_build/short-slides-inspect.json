@@ -1,0 +1,709 @@
+[
+  {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "title": "FEASIBILITY AND VIABILITY",
+    "elements": [
+      {
+        "id": "im/q1sbal07",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/p0ju1gjm",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/b2lc3q1s",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/sna103ap",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "FEASIBILITY AND VIABILITY",
+        "position": {
+          "left": 64,
+          "top": 42.19,
+          "width": 1152,
+          "height": 120
+        }
+      },
+      {
+        "id": "sh/1cj2d8b6",
+        "kind": "shape",
+        "name": "Rectangle 1",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        }
+      },
+      {
+        "id": "sh/doj29oba",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "4",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        }
+      },
+      {
+        "id": "sh/ih8ju9sn",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        }
+      },
+      {
+        "id": "sh/kbm987y5",
+        "kind": "shape",
+        "name": "demo-ready-card",
+        "position": {
+          "left": 72,
+          "top": 168,
+          "width": 548,
+          "height": 376
+        }
+      },
+      {
+        "id": "sh/5cva1cfq",
+        "kind": "shape",
+        "name": "pilot-needs-card",
+        "position": {
+          "left": 660,
+          "top": 168,
+          "width": 548,
+          "height": 376
+        }
+      },
+      {
+        "id": "sh/i94r6xgz",
+        "kind": "textbox",
+        "name": "demo-ready-heading",
+        "text": "DEMO READY",
+        "position": {
+          "left": 104,
+          "top": 194,
+          "width": 484,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/jadsz2xk",
+        "kind": "textbox",
+        "name": "pilot-needs-heading",
+        "text": "PILOT NEEDS",
+        "position": {
+          "left": 692,
+          "top": 194,
+          "width": 484,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/w72947yt",
+        "kind": "shape",
+        "name": "demo-ready-item-0",
+        "position": {
+          "left": 100,
+          "top": 246,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/x8vaxsfe",
+        "kind": "textbox",
+        "name": "demo-ready-item-copy-0",
+        "text": "Next.js App",
+        "position": {
+          "left": 118,
+          "top": 253,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/a5kr2xg3",
+        "kind": "shape",
+        "name": "demo-ready-item-1",
+        "position": {
+          "left": 100,
+          "top": 311,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/v6tsv2xo",
+        "kind": "textbox",
+        "name": "demo-ready-item-copy-1",
+        "text": "GPS: Photo / Pin / Browser",
+        "position": {
+          "left": 118,
+          "top": 318,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/g36tgryd",
+        "kind": "shape",
+        "name": "demo-ready-item-2",
+        "position": {
+          "left": 100,
+          "top": 376,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/h4fa9wfy",
+        "kind": "textbox",
+        "name": "demo-ready-item-copy-2",
+        "text": "AI Detection",
+        "position": {
+          "left": 118,
+          "top": 383,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/p0batw72",
+        "kind": "shape",
+        "name": "demo-ready-item-3",
+        "position": {
+          "left": 100,
+          "top": 441,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/oz29krqh",
+        "kind": "textbox",
+        "name": "demo-ready-item-copy-3",
+        "text": "Warranty Match",
+        "position": {
+          "left": 118,
+          "top": 448,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/3ytsrmpw",
+        "kind": "shape",
+        "name": "pilot-needs-item-0",
+        "position": {
+          "left": 688,
+          "top": 246,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/2xkrih8b",
+        "kind": "textbox",
+        "name": "pilot-needs-item-copy-0",
+        "text": "Verified Registry",
+        "position": {
+          "left": 706,
+          "top": 253,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/1wbapc7q",
+        "kind": "shape",
+        "name": "pilot-needs-item-1",
+        "position": {
+          "left": 688,
+          "top": 311,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/gv29g7q5",
+        "kind": "textbox",
+        "name": "pilot-needs-item-copy-1",
+        "text": "Officer Login",
+        "position": {
+          "left": 706,
+          "top": 318,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/fu9sn2p0",
+        "kind": "shape",
+        "name": "pilot-needs-item-2",
+        "position": {
+          "left": 688,
+          "top": 376,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/et0reh8f",
+        "kind": "textbox",
+        "name": "pilot-needs-item-copy-2",
+        "text": "Field Verification",
+        "position": {
+          "left": 706,
+          "top": 383,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/tsrqlc7u",
+        "kind": "shape",
+        "name": "pilot-needs-item-3",
+        "position": {
+          "left": 688,
+          "top": 441,
+          "width": 490,
+          "height": 48
+        }
+      },
+      {
+        "id": "sh/sri9s7q9",
+        "kind": "textbox",
+        "name": "pilot-needs-item-copy-3",
+        "text": "1 Ward Pilot",
+        "position": {
+          "left": 706,
+          "top": 448,
+          "width": 454,
+          "height": 34
+        }
+      },
+      {
+        "id": "sh/ilwf69kv",
+        "kind": "textbox",
+        "name": "synthetic-data-truth",
+        "text": "Synthetic Data Used. No Fake Claims.",
+        "position": {
+          "left": 72,
+          "top": 578,
+          "width": 1136,
+          "height": 36
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/i107q5of",
+    "index": 4,
+    "title": "IMPACT AND BENEFITS",
+    "elements": [
+      {
+        "id": "im/ulsbm18f",
+        "kind": "image",
+        "name": "Picture 3",
+        "position": {
+          "left": -46.46,
+          "top": -33.03,
+          "width": 1350.98,
+          "height": 759.93
+        }
+      },
+      {
+        "id": "im/tkjutw7u",
+        "kind": "image",
+        "name": "Picture 2",
+        "position": {
+          "left": -46.46,
+          "top": -42.62,
+          "width": 612.86,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "im/vm1cv6p0",
+        "kind": "image",
+        "name": "Picture 4",
+        "position": {
+          "left": 1077.39,
+          "top": -42.62,
+          "width": 227.13,
+          "height": 144.81
+        }
+      },
+      {
+        "id": "sh/dgbulwnm",
+        "kind": "textbox",
+        "name": "Title 1",
+        "text": "IMPACT AND BENEFITS",
+        "position": {
+          "left": 300,
+          "top": 38,
+          "width": 680,
+          "height": 70
+        }
+      },
+      {
+        "id": "sh/032tgr6d",
+        "kind": "shape",
+        "name": "Rectangle 6",
+        "position": {
+          "left": -62.84,
+          "top": 673.85,
+          "width": 1380.65,
+          "height": 53.04
+        }
+      },
+      {
+        "id": "sh/n6dcr65o",
+        "kind": "textbox",
+        "name": "Slide Number Placeholder 5",
+        "text": "5",
+        "position": {
+          "left": 978.25,
+          "top": 680.84,
+          "width": 298.67,
+          "height": 38.33
+        }
+      },
+      {
+        "id": "sh/m5kbi1oj",
+        "kind": "textbox",
+        "name": "Footer Placeholder 6",
+        "text": "@PromptWars × NARAYANA! 2026 Idea submission",
+        "position": {
+          "left": 0,
+          "top": 681.67,
+          "width": 589.68,
+          "height": 38.33
+        }
+      },
+      {
+        "id": "sh/w32dkbuh",
+        "kind": "textbox",
+        "name": "impact-lead",
+        "text": "Core value: faster triage plus provable accountability for road repairs.",
+        "position": {
+          "left": 58,
+          "top": 134,
+          "width": 1164,
+          "height": 20
+        }
+      },
+      {
+        "id": "sh/x4vedgvm",
+        "kind": "shape",
+        "name": "card-Report with context",
+        "position": {
+          "left": 48,
+          "top": 163,
+          "width": 286,
+          "height": 158
+        }
+      },
+      {
+        "id": "sh/ahkvi1cb",
+        "kind": "shape",
+        "name": "accent-Report with context",
+        "position": {
+          "left": 49,
+          "top": 164,
+          "width": 6,
+          "height": 156
+        }
+      },
+      {
+        "id": "sh/v2twb6dw",
+        "kind": "textbox",
+        "name": "kicker-Report with context",
+        "text": "RESIDENTS",
+        "position": {
+          "left": 65,
+          "top": 175,
+          "width": 256,
+          "height": 18
+        }
+      },
+      {
+        "id": "sh/k7mxovud",
+        "kind": "textbox",
+        "name": "heading-Report with context",
+        "text": "Report with context",
+        "position": {
+          "left": 65,
+          "top": 197,
+          "width": 256,
+          "height": 26
+        }
+      },
+      {
+        "id": "sh/58vehgvy",
+        "kind": "textbox",
+        "name": "copy-Report with context",
+        "text": "Attach a photo, location source and voice note; follow the ticket status.",
+        "position": {
+          "left": 65,
+          "top": 228,
+          "width": 256,
+          "height": 86
+        }
+      },
+      {
+        "id": "sh/i54fmlc7",
+        "kind": "shape",
+        "name": "card-Review by risk",
+        "position": {
+          "left": 350,
+          "top": 163,
+          "width": 286,
+          "height": 158
+        }
+      },
+      {
+        "id": "sh/j6dwfqds",
+        "kind": "shape",
+        "name": "accent-Review by risk",
+        "position": {
+          "left": 351,
+          "top": 164,
+          "width": 6,
+          "height": 156
+        }
+      },
+      {
+        "id": "sh/sb6xsvu9",
+        "kind": "textbox",
+        "name": "kicker-Review by risk",
+        "text": "ROAD OFFICERS",
+        "position": {
+          "left": 367,
+          "top": 175,
+          "width": 256,
+          "height": 18
+        }
+      },
+      {
+        "id": "sh/tcfel0vu",
+        "kind": "textbox",
+        "name": "heading-Review by risk",
+        "text": "Review by risk",
+        "position": {
+          "left": 367,
+          "top": 197,
+          "width": 256,
+          "height": 26
+        }
+      },
+      {
+        "id": "sh/hgrmpwj2",
+        "kind": "textbox",
+        "name": "copy-Review by risk",
+        "text": "See severity, warranty status, nearby duplicates and rain context together.",
+        "position": {
+          "left": 367,
+          "top": 228,
+          "width": 256,
+          "height": 86
+        }
+      },
+      {
+        "id": "sh/gfi5grih",
+        "kind": "shape",
+        "name": "card-Clear repair notice",
+        "position": {
+          "left": 652,
+          "top": 163,
+          "width": 286,
+          "height": 158
+        }
+      },
+      {
+        "id": "sh/fe94nm1w",
+        "kind": "shape",
+        "name": "accent-Clear repair notice",
+        "position": {
+          "left": 653,
+          "top": 164,
+          "width": 6,
+          "height": 156
+        }
+      },
+      {
+        "id": "sh/ud0ne10b",
+        "kind": "textbox",
+        "name": "kicker-Clear repair notice",
+        "text": "CONTRACTORS",
+        "position": {
+          "left": 669,
+          "top": 175,
+          "width": 256,
+          "height": 18
+        }
+      },
+      {
+        "id": "sh/pkr6tgjy",
+        "kind": "textbox",
+        "name": "heading-Clear repair notice",
+        "text": "Clear repair notice",
+        "position": {
+          "left": 669,
+          "top": 197,
+          "width": 256,
+          "height": 26
+        }
+      },
+      {
+        "id": "sh/4ji5kbid",
+        "kind": "textbox",
+        "name": "copy-Clear repair notice",
+        "text": "Notice includes road, GPS link, dimensions and a response window.",
+        "position": {
+          "left": 669,
+          "top": 228,
+          "width": 256,
+          "height": 86
+        }
+      },
+      {
+        "id": "sh/3i94r61s",
+        "kind": "shape",
+        "name": "card-Track warranty exposure",
+        "position": {
+          "left": 954,
+          "top": 163,
+          "width": 278,
+          "height": 158
+        }
+      },
+      {
+        "id": "sh/2h0ni107",
+        "kind": "shape",
+        "name": "accent-Track warranty exposure",
+        "position": {
+          "left": 955,
+          "top": 164,
+          "width": 6,
+          "height": 156
+        }
+      },
+      {
+        "id": "sh/5o7mhcju",
+        "kind": "textbox",
+        "name": "kicker-Track warranty exposure",
+        "text": "PUBLIC FINANCE",
+        "position": {
+          "left": 971,
+          "top": 175,
+          "width": 248,
+          "height": 18
+        }
+      },
+      {
+        "id": "sh/kny587i9",
+        "kind": "textbox",
+        "name": "heading-Track warranty exposure",
+        "text": "Track warranty exposure",
+        "position": {
+          "left": 971,
+          "top": 197,
+          "width": 248,
+          "height": 26
+        }
+      },
+      {
+        "id": "sh/atcjidg7",
+        "kind": "textbox",
+        "name": "copy-Track warranty exposure",
+        "text": "Identify active DLP defects and duplicate reports before separate work is commissioned.",
+        "position": {
+          "left": 971,
+          "top": 228,
+          "width": 248,
+          "height": 86
+        }
+      },
+      {
+        "id": "sh/vu5kbihc",
+        "kind": "textbox",
+        "name": "impact-table-title",
+        "text": "PILOT OUTCOMES TO MEASURE",
+        "position": {
+          "left": 58,
+          "top": 337,
+          "width": 1160,
+          "height": 22
+        }
+      },
+      {
+        "id": "tb/ra94bud0",
+        "kind": "table",
+        "text": "Outcome area\tPilot measure\tEvidence needed\tTarget to validate\nResponse speed\tMedian report-to-review and report-to-notice time\tTimestamped intake, review and dispatch log\tPilot target: reduce report-to-notice time from days to minutes.\nWarranty accountability\tShare of reports matched to verified road and tender records\tApproved road registry and match audit\tPilot target: match each report to approved road records or flag gaps.\nDuplicate handling\tDuplicate reports found, merged and escalated\tLocation review and merge log\tPilot target: flag nearby duplicates for officer review before dispatch.\nRepair quality\tShare of proposed repairs approved after visual and field review\tBefore/after photos plus inspector decision\tPilot target: require field review of size estimates and before/after evidence.\nPublic value\tDLP repairs completed without a separate municipal work order\tTender and work-order audit; do not infer savings from estimates alone\tPilot target: confirm active warranty before a separate work order.",
+        "position": {
+          "left": 58,
+          "top": 365,
+          "width": 1164,
+          "height": 252
+        }
+      },
+      {
+        "id": "sh/xwn2dszi",
+        "kind": "textbox",
+        "name": "impact-caveat",
+        "text": "Pilot targets are hypotheses to validate. No outcomes, cost savings or percentages have been measured.",
+        "position": {
+          "left": 58,
+          "top": 627,
+          "width": 1164,
+          "height": 24
+        }
+      },
+      {
+        "id": "sh/ihw3mxg3",
+        "kind": "textbox",
+        "name": "impact-pilot-goals",
+        "text": "Pilot goals to validate: 50% faster triage  •  90% duplicate detection  •  100% repair tracking",
+        "position": {
+          "left": 58,
+          "top": 108,
+          "width": 1164,
+          "height": 22
+        }
+      }
+    ]
+  }
+]
