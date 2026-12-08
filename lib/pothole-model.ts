@@ -39,7 +39,7 @@ function reject(width:number,height:number,reason:string):Analysis{
 }
 
 export async function analyzePotholeImage(input:Buffer):Promise<Analysis>{
-  if(input.byteLength===0||input.byteLength>8*1024*1024)throw new Error('Photo must be under 8 MB.');
+  if(input.byteLength===0||input.byteLength>4*1024*1024)throw new Error('Photo must be under 4 MB.');
   const decoder=sharp(input,{limitInputPixels:20_000_000,failOn:'error'});
   const normalized=await decoder.rotate().toBuffer({resolveWithObject:true});
   const width=normalized.info.width,height=normalized.info.height;

@@ -42,5 +42,5 @@ export function parseImageDataUrl(value:unknown):Buffer|null{
   const match=/^data:image\/(?:jpeg|png|webp);base64,([A-Za-z0-9+/]+={0,2})$/.exec(value);
   if(!match)return null;
   const image=Buffer.from(match[1],'base64');
-  return image.length>0&&image.length<=8*1024*1024?image:null;
+  return image.length>0&&image.length<=4*1024*1024?image:null;
 }

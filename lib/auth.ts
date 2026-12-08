@@ -1,33 +1,28 @@
-import {createHmac,createHash,timingSafeEqual} from 'node:crypto';
+import {firebaseAuth} from '@/lib/firebase-admin';
 
-export const OFFICER_COOKIE='roadguard_officer_session';
-const SESSION_TTL=12*60*60*1000;
-type Session={role:'official';username:string;exp:number};
+export const OFFICER_COOKIE='roadguard_firebase_session';
+export const SESSION_TTL_MS=5*24*60*60*1000;
+const SESSION_TTL=SESSION_TTL_MS;
+function allowedOfficer(email:string){return new Set((process.env.OFFICER_EMAILS||'').split(',').map(value=>value.trim().toLowerCase()).filter(Boolean)).has(email.toLowerCase());}
+function cookieFrom(request:Request){return (request.headers.get('cookie')||'').split(';').map(item=>item.trim()).find(item=>item.startsWith(`${OFFICER_COOKIE}=`))?.slice(OFFICER_COOKIE.length+1)||'';}
 
-function secret(){
-  const value=process.env.ANALYSIS_TOKEN_SECRET||'';
-  if(value.length<32)throw new Error('ANALYSIS_TOKEN_SECRET must contain at least 32 characters.');
-  return value;
+export async function createOfficerSession(idToken:string){
+  const auth=firebaseAuth(),decoded=await auth.verifyIdToken(idToken,true);
+  const email=decoded.email||'';
+  if(!email)throw new Error('This Firebase account has no email address. Sign in with an email account.');
+  if(!decoded.email_verified)throw new Error('Verify this email address in Firebase before official sign-in.');
+  if(!allowedOfficer(email))throw new Error('This email is not listed in OFFICER_EMAILS. Add it to the officer allowlist, then restart the app.');
+  if(Date.now()/1000-(decoded.auth_time||0)>5*60)throw new Error('Please sign in again before opening the staff workspace.');
+  return {token:await auth.createSessionCookie(idToken,{expiresIn:SESSION_TTL}),maxAge:SESSION_TTL/1000,email};
 }
-function sign(value:string){return createHmac('sha256',secret()).update(`roadguard-officer-v1:${value}`).digest('base64url');}
-function equal(a:string,b:string){return timingSafeEqual(createHash('sha256').update(a).digest(),createHash('sha256').update(b).digest());}
 
-export function checkOfficerCredentials(username:string,password:string){
-  const configuredUser=process.env.OFFICER_USERNAME||'',configuredPassword=process.env.OFFICER_PASSWORD||'';
-  if(!configuredUser||!configuredPassword||configuredPassword.length<12||secret().length<32)return false;
-  return equal(username,configuredUser)&&equal(password,configuredPassword);
-}
-export function createOfficerSession(username:string){
-  const payload=Buffer.from(JSON.stringify({role:'official',username,exp:Date.now()+SESSION_TTL} satisfies Session)).toString('base64url');
-  return {token:`${payload}.${sign(payload)}`,maxAge:SESSION_TTL/1000};
-}
-export function hasOfficerSession(request:Request){
+export async function officerSession(request:Request){
   try{
-    const cookies=request.headers.get('cookie')||'';
-    const token=cookies.split(';').map(item=>item.trim()).find(item=>item.startsWith(`${OFFICER_COOKIE}=`))?.slice(OFFICER_COOKIE.length+1)||'';
-    const [payload,signature,...extra]=token.split('.');
-    if(!payload||!signature||extra.length||!equal(signature,sign(payload)))return false;
-    const session=JSON.parse(Buffer.from(payload,'base64url').toString('utf8')) as Session;
-    return session.role==='official'&&typeof session.username==='string'&&Number.isSafeInteger(session.exp)&&session.exp>Date.now();
-  }catch{return false;}
+    const token=cookieFrom(request);if(!token)return null;
+    const decoded=await firebaseAuth().verifySessionCookie(token,true),email=decoded.email||'';
+    if(!email||!decoded.email_verified||!allowedOfficer(email))return null;
+    return {uid:decoded.uid,email};
+  }catch{return null;}
 }
+
+export async function hasOfficerSession(request:Request){return !!(await officerSession(request));}

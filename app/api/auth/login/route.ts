@@ -1,17 +1,19 @@
 import {NextResponse} from 'next/server';
-import {checkOfficerCredentials,createOfficerSession,OFFICER_COOKIE} from '@/lib/auth';
+import {createOfficerSession,OFFICER_COOKIE} from '@/lib/auth';
 
 export const runtime='nodejs';
 export async function POST(request:Request){
   try{
-    const body=await request.json();
-    const username=typeof body.username==='string'?body.username.slice(0,120):'',password=typeof body.password==='string'?body.password.slice(0,256):'';
-    if(!checkOfficerCredentials(username,password))return NextResponse.json({error:'Sign-in failed. Check your official credentials and server configuration.'},{status:401});
-    const session=createOfficerSession(username),response=NextResponse.json({ok:true});
+    const origin=request.headers.get('origin');
+    if(origin&&new URL(origin).host!==new URL(request.url).host)return NextResponse.json({error:'Invalid sign-in origin.'},{status:403});
+    const body=await request.json(),idToken=typeof body.idToken==='string'?body.idToken:'';
+    if(!idToken||idToken.length>10000)return NextResponse.json({error:'A Firebase sign-in token is required.'},{status:400});
+    const session=await createOfficerSession(idToken),response=NextResponse.json({ok:true,email:session.email});
     response.cookies.set(OFFICER_COOKIE,session.token,{httpOnly:true,secure:process.env.NODE_ENV==='production',sameSite:'lax',path:'/',maxAge:session.maxAge});
     return response;
   }catch(error){
     const message=error instanceof Error?error.message:'Sign-in is unavailable.';
-    return NextResponse.json({error:message.includes('ANALYSIS_TOKEN_SECRET')?message:'Sign-in is unavailable. Check the server credentials.'},{status:503});
+    const expected=/not listed in OFFICER_EMAILS|verify this email|no email address|sign in again/i.test(message);
+    return NextResponse.json({error:expected?message:'Sign-in is unavailable. Check Firebase server configuration.'},{status:expected?403:503});
   }
 }
