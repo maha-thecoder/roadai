@@ -31,6 +31,10 @@ export async function POST(request:Request){
       console.error('Pothole detector configuration error:',message);
       return NextResponse.json({error:'The pothole detector is not available. Contact the project administrator.'},{status:503});
     }
+    if(/ANALYSIS_TOKEN_SECRET/i.test(message)){
+      console.error('Pothole analysis token configuration error:',message);
+      return NextResponse.json({error:'Image analysis is not configured on the server. Set ANALYSIS_TOKEN_SECRET to a random value of at least 32 characters in Vercel, then redeploy.'},{status:503});
+    }
     if(/unsupported image format|corrupt|pixel limit|input image exceeds/i.test(message.toLowerCase()))return NextResponse.json({error:'This photo cannot be decoded. Try a JPEG, PNG, or WebP image.'},{status:415});
     if(/at least 64|could not prepare this photo|under 4 mb/i.test(message.toLowerCase()))return NextResponse.json({error:message},{status:422});
     console.error('Pothole image analysis failed:',error);

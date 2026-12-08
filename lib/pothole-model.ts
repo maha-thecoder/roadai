@@ -11,6 +11,11 @@ const MODEL_ID='roadguard-pothole-yolo26n' as const;
 const MODEL_REVISION='f45b4f7' as const;
 const MODEL_SHA256='4b1a73a0ead1d08eb41bba6dd84d74e79dfd1bac2b41ba443b02c9e9f43588dd';
 const MODEL_PATH=path.join(process.cwd(),'models','pothole-detector.onnx');
+const WASM_DIR=path.join(process.cwd(),'node_modules','onnxruntime-web','dist');
+const WASM_PATHS={
+  mjs:path.join(WASM_DIR,'ort-wasm-simd-threaded.mjs'),
+  wasm:path.join(WASM_DIR,'ort-wasm-simd-threaded.wasm'),
+};
 
 let sessionPromise:Promise<ort.InferenceSession>|undefined;
 
@@ -18,6 +23,7 @@ async function loadSession(){
   if(!sessionPromise){
     ort.env.wasm.numThreads=1;
     ort.env.logLevel='error';
+    ort.env.wasm.wasmPaths=WASM_PATHS;
     sessionPromise=(async()=>{
       const model=await readFile(MODEL_PATH);
       const digest=createHash('sha256').update(model).digest('hex');
